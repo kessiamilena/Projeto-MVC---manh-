@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Bibliotec MVC - manha")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2f0dd4dfe2e00a3547897d1729ce598f16341499")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+accdefed752d48c4cb4bf07c0d61181acfe90859")]
 [assembly: System.Reflection.AssemblyProductAttribute("Bibliotec MVC - manha")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Bibliotec MVC - manha")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
